@@ -1,7 +1,6 @@
 package com.vicviri.stockcontableinteligente.ui.theme
 
 import androidx.compose.ui.graphics.Color
-
 val primaryLight = Color(0xFF415F91)
 val onPrimaryLight = Color(0xFFFFFFFF)
 val primaryContainerLight = Color(0xFFD6E3FF)
@@ -217,3 +216,33 @@ val surfaceContainerLowDarkHighContrast = Color(0xFF1A2121)
 val surfaceContainerDarkHighContrast = Color(0xFF2B3132)
 val surfaceContainerHighDarkHighContrast = Color(0xFF363D3D)
 val surfaceContainerHighestDarkHighContrast = Color(0xFF424849)
+
+val alertaLight = Color(0xFF6D5E0E)
+val onAlertaLight = Color(0xFFFFFFFF)
+val alertaContainerLight = Color(0xFFF9E287)
+val onAlertaContainerLight = Color(0xFF534600)
+
+val alertaLightMediumContrast = Color(0xFF403600)
+val onAlertaLightMediumContrast = Color(0xFFFFFFFF)
+val alertaContainerLightMediumContrast = Color(0xFF7D6C1E)
+val onAlertaContainerLightMediumContrast = Color(0xFFFFFFFF)
+
+val alertaLightHighContrast = Color(0xFF352C00)
+val onAlertaLightHighContrast = Color(0xFFFFFFFF)
+val alertaContainerLightHighContrast = Color(0xFF564800)
+val onAlertaContainerLightHighContrast = Color(0xFFFFFFFF)
+
+val alertaDark = Color(0xFFDBC66E)
+val onAlertaDark = Color(0xFF3A3000)
+val alertaContainerDark = Color(0xFF534600)
+val onAlertaContainerDark = Color(0xFFF9E287)
+
+val alertaDarkMediumContrast = Color(0xFFF2DC82)
+val onAlertaDarkMediumContrast = Color(0xFF2D2500)
+val alertaContainerDarkMediumContrast = Color(0xFFA3903F)
+val onAlertaContainerDarkMediumContrast = Color(0xFF000000)
+
+val alertaDarkHighContrast = Color(0xFFFFF0BA)
+val onAlertaDarkHighContrast = Color(0xFF000000)
+val alertaContainerDarkHighContrast = Color(0xFFD7C26B)
+val onAlertaContainerDarkHighContrast = Color(0xFF0F0B00)
